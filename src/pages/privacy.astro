@@ -1,0 +1,139 @@
+---
+// Nowa Analytics（運営者本人用の分析ツール）の説明ページ。Google Cloud の OAuth 同意画面に載せるためだけのもの。
+// サイトの訪問者向けではないので、共通レイアウトを使わない（メニュー・言語切替・hreflang・計測を付けない）。
+// どのページからもリンクせず、検索結果にも出さない（noindex）。
+// 共通の theme.css は読み込まない（読み込むと、ほかのページのスタイルのまとめ方まで変わるため）。色はサイトと同じ値をここに書く。
+
+const title = 'Nowa Analytics プライバシーポリシー／利用規約';
+---
+
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>{title}</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#070d1c" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant:wght@300;400&family=Noto+Serif+JP:wght@300;400&display=swap" />
+  </head>
+  <body>
+    <main class="policy">
+      <p class="policy__brand">NOWA MUSIC</p>
+      <h1 class="policy__title">Nowa Analytics<br />プライバシーポリシー／利用規約</h1>
+      <p class="policy__date">最終更新：2026年11月29日</p>
+
+      <section>
+        <h2>1. このアプリについて</h2>
+        <p>「Nowa Analytics」は、Nowa Music（運営者）が、自分のYouTubeチャンネルの分析データを、自分のパソコンで確認するための個人用ツールです。一般の方にはご利用いただけません。</p>
+      </section>
+
+      <section>
+        <h2>2. 取得する情報</h2>
+        <p>運営者本人がGoogleの許可画面で承認した、次の読み取り専用の権限だけを使います。</p>
+        <ul>
+          <li>YouTubeチャンネルの情報・動画の情報の読み取り（youtube.readonly）</li>
+          <li>YouTubeアナリティクスの数字（再生回数、視聴者数、登録者数など）の読み取り（yt-analytics.readonly）</li>
+        </ul>
+        <p>動画の投稿、削除、コメントの操作など、チャンネルを変更することはしません。</p>
+      </section>
+
+      <section>
+        <h2>3. 情報の使いみち</h2>
+        <p>取得した数字は、運営者自身が、パソコンの画面でチャンネルの状況を確認するためだけに使います。広告には使いません。第三者への提供、販売、共有はしません。</p>
+      </section>
+
+      <section>
+        <h2>4. 保存</h2>
+        <p>許可の記録と、取得した数字は、運営者のパソコン内に保存します。運営者は、分析の補助として、取得した数字をAIアシスタントに見せることがあります。</p>
+      </section>
+
+      <section>
+        <h2>5. 許可の取り消し・削除</h2>
+        <p>運営者は、Googleアカウントの「サードパーティによるアクセス」から、いつでも許可を取り消すことができます。パソコン内の保存データも、いつでも削除できます。</p>
+      </section>
+
+      <section>
+        <h2>6. 利用規約</h2>
+        <p>このアプリは、運営者本人のみが、自己責任で使用します。数字の正確性は保証しません。</p>
+      </section>
+
+      <section>
+        <h2>7. お問い合わせ</h2>
+        <p>Nowa Music　<a href="mailto:nowamusic.jp@gmail.com">nowamusic.jp@gmail.com</a></p>
+      </section>
+    </main>
+  </body>
+</html>
+
+<style is:global>
+  :root {
+    --bg-deep: #070d1c;
+    --bg-mid: #0d1730;
+    --bg-far: #101d3c;
+    --text: #e8edf7;
+    --text-dim: rgba(232, 237, 247, 0.62);
+    --accent: #9db4e0;
+    --line: rgba(157, 180, 224, 0.22);
+    --amber: #d9b27c;
+    --font-display: "Cormorant", "Noto Serif JP", serif;
+    --font-serif: "Noto Serif JP", "Yu Mincho", "Hiragino Mincho ProN", serif;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(180deg, var(--bg-deep) 0%, var(--bg-mid) 45%, var(--bg-far) 100%);
+    background-attachment: fixed;
+    color: var(--text);
+    font-family: var(--font-serif);
+    font-weight: 300;
+    letter-spacing: 0.06em;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--line); }
+</style>
+
+<style>
+  .policy {
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: clamp(4rem, 12vw, 7rem) 1.25rem 6rem;
+    font-size: 0.95rem;
+    line-height: 2;
+  }
+  .policy__brand {
+    font-family: var(--font-display);
+    font-size: 0.75rem;
+    letter-spacing: 0.45em;
+    color: var(--amber);
+    margin: 0 0 2rem;
+  }
+  .policy__title {
+    font-size: clamp(1.3rem, 5vw, 1.8rem);
+    font-weight: 300;
+    line-height: 1.7;
+    letter-spacing: 0.04em;
+    margin: 0 0 1rem;
+  }
+  .policy__date {
+    font-size: 0.8rem;
+    color: var(--text-dim);
+    margin: 0 0 3rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--line);
+  }
+  section { margin: 0 0 2.5rem; }
+  h2 {
+    font-size: 1rem;
+    font-weight: 400;
+    letter-spacing: 0.06em;
+    margin: 0 0 0.75rem;
+  }
+  p { margin: 0 0 0.9rem; }
+  ul { margin: 0 0 0.9rem; padding-left: 1.2rem; }
+  li { margin-bottom: 0.4rem; }
+</style>
