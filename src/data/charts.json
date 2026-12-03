@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-02T18:10:52.534Z",
-  "checkedDate": "2026-12-03",
+  "checkedAt": "2026-12-03T22:08:23.614Z",
+  "checkedDate": "2026-12-04",
   "releasesChecked": 110,
   "songs": [
     {
@@ -40,7 +40,7 @@
           "chartLabel": "iTunes Store • J-Pop トップソング",
           "country": "us",
           "countryLabel": "アメリカ",
-          "current": 62,
+          "current": null,
           "best": 1,
           "bestDate": "2026-11-03"
         },
@@ -329,6 +329,22 @@
       ]
     },
     {
+      "id": "r5VutdnP:もう一度だけ名前を呼んで",
+      "title": "もう一度だけ名前を呼んで",
+      "url": "https://linkco.re/r5VutdnP",
+      "rows": [
+        {
+          "chart": "itunes-jpop-songs",
+          "chartLabel": "iTunes Store • J-Pop トップソング",
+          "country": "br",
+          "countryLabel": "ブラジル",
+          "current": null,
+          "best": 1,
+          "bestDate": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "evUMVcXM:あの日、違う未来を選んでいたら",
       "title": "あの日、違う未来を選んでいたら",
       "url": "https://linkco.re/evUMVcXM",
@@ -374,7 +390,7 @@
           "chartLabel": "iTunes Store • J-Pop トップソング",
           "country": "us",
           "countryLabel": "アメリカ",
-          "current": null,
+          "current": 63,
           "best": 22,
           "bestDate": "2026-11-11"
         }
@@ -442,7 +458,7 @@
           "chartLabel": "iTunes Store • J-Pop トップソング",
           "country": "us",
           "countryLabel": "アメリカ",
-          "current": null,
+          "current": 62,
           "best": 17,
           "bestDate": "2026-11-06"
         },
@@ -663,22 +679,6 @@
           "current": null,
           "best": 4,
           "bestDate": "2026-11-01"
-        }
-      ]
-    },
-    {
-      "id": "r5VutdnP:もう一度だけ名前を呼んで",
-      "title": "もう一度だけ名前を呼んで",
-      "url": "https://linkco.re/r5VutdnP",
-      "rows": [
-        {
-          "chart": "itunes-jpop-songs",
-          "chartLabel": "iTunes Store • J-Pop トップソング",
-          "country": "br",
-          "countryLabel": "ブラジル",
-          "current": null,
-          "best": 4,
-          "bestDate": "2026-11-23"
         }
       ]
     },
