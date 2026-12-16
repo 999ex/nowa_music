@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-15T16:43:02.874Z",
+  "checkedAt": "2026-12-16T10:14:35.423Z",
   "checkedDate": "2026-12-16",
-  "releasesChecked": 110,
+  "releasesChecked": 113,
   "songs": [
     {
       "id": "F5AN7X0P:伝えられなかった想い",
@@ -76,7 +76,7 @@
           "chartLabel": "iTunes Store • J-Pop トップソング",
           "country": "sg",
           "countryLabel": "シンガポール",
-          "current": 6,
+          "current": 15,
           "best": 5,
           "bestDate": "2026-10-31"
         },
