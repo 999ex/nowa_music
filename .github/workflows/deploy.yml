@@ -101,7 +101,7 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
 
   # 公開を済ませたあとに、気づくべきことがあった日だけ、ここを失敗にして GitHub から通知メールを出す
   report:
