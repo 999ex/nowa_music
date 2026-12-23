@@ -1,0 +1,21 @@
+# 部品の更新の提案を、GitHub が自動で作る。
+# ・脆弱性の修正は、下の設定とは別に（リポジトリ設定の Dependabot security updates で）すぐ提案される。
+# ・ここは、欠陥が出る前に部品を新しく保つための、週1回の定期チェック。
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+      time: '07:00'
+      timezone: Asia/Tokyo
+    open-pull-requests-limit: 3
+    groups:
+      minor-and-patch:
+        update-types: [minor, patch]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+      timezone: Asia/Tokyo

@@ -25,6 +25,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       charts_outcome: ${{ steps.charts.outcome }}
+      audit_outcome: ${{ steps.audit.outcome }}
     steps:
       - uses: actions/checkout@v4
 
@@ -36,7 +37,13 @@ jobs:
 
       - run: npm ci
 
+      # 部品に「高」以上の欠陥が見つかったとき、
+      #  ・コードを変えた公開（push）と手動実行は、ここで止める（欠陥のある部品で新しいコードを公開しない）
+      #  ・毎日の自動更新（schedule）は止めず、データの更新と公開を続ける。欠陥のある部品はサイトを作る時だけ
+      #    動き、訪問者の画面には出ないため。代わりに、最後の report で失敗にして警告メールを出す
       - name: 依存部品のセキュリティ確認
+        id: audit
+        continue-on-error: ${{ github.event_name == 'schedule' }}
         run: npm audit --audit-level=high
 
       - name: テスト
@@ -96,12 +103,20 @@ jobs:
       - id: deployment
         uses: actions/deploy-pages@v4
 
-  # チャート実績の取得に失敗した日は、サイトの公開を済ませたあとでここを失敗にして知らせる
+  # 公開を済ませたあとに、気づくべきことがあった日だけ、ここを失敗にして GitHub から通知メールを出す
   report:
     needs: [build, deploy]
-    if: needs.build.outputs.charts_outcome == 'failure'
+    if: needs.build.outputs.charts_outcome == 'failure' || needs.build.outputs.audit_outcome == 'failure'
     runs-on: ubuntu-latest
+    env:
+      CHARTS: ${{ needs.build.outputs.charts_outcome }}
+      AUDIT: ${{ needs.build.outputs.audit_outcome }}
     steps:
       - run: |
-          echo "::error::TuneCoreからチャート実績を取得できませんでした。サイトは前回までの記録のまま公開されています。TuneCore のページの形が変わった可能性があるので、build の「TuneCoreからチャート実績を取得」の記録を確認してください。"
+          if [ "$AUDIT" = "failure" ]; then
+            echo "::error::部品に「高」以上のセキュリティ欠陥が見つかりました。サイトは今日のデータで公開されましたが、部品の更新が必要です。build の「依存部品のセキュリティ確認」の記録を確認し、Claude に相談してください。"
+          fi
+          if [ "$CHARTS" = "failure" ]; then
+            echo "::error::TuneCoreからチャート実績を取得できませんでした。サイトは前回までの記録のまま公開されています。TuneCore のページの形が変わった可能性があるので、build の「TuneCoreからチャート実績を取得」の記録を確認してください。"
+          fi
           exit 1
