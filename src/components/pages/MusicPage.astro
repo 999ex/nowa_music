@@ -17,7 +17,7 @@ const { albums } = buildCatalog(raw);
       <div class="container">
         <div class="section__head">
           <p class="section__label">MUSIC</p>
-          <h1 class="section__title page__title">{m.title}</h1>
+          <h1 class="section__title page__title music-tagline">{m.title}</h1>
         </div>
       </div>
     </section>
@@ -47,4 +47,10 @@ const { albums } = buildCatalog(raw);
 
 <style>
   .head { padding-top: 9rem; }
+  /* キャッチコピーは1行に収める（長い言語は均等に折り返す） */
+  .music-tagline {
+    font-size: clamp(1.1rem, 4.4vw, 2.5rem);
+    text-wrap: balance;
+    word-break: auto-phrase; /* 日本語は文節の切れ目で折り返す */
+  }
 </style>
