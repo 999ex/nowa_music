@@ -112,7 +112,7 @@ export const messages = {
       charts: { 'itunes-jpop-songs': 'iTunes Store・J-Pop トップソング', 'itunes-all-songs': 'iTunes Store・ミュージック 総合トップソング' },
     },
     music: {
-      title: '夜が終わるまで、流していられる歌。',
+      title: 'あなたの記憶と重なる歌が、ここにある。',
       description: 'Nowa Music のアルバムと最新の楽曲。夜にそっと寄り添う女性ボーカルのJ-POPバラード。',
       more: 'もっと聴く（YouTubeチャンネル）',
     },
@@ -222,7 +222,7 @@ export const messages = {
       charts: { 'itunes-jpop-songs': 'iTunes Store · J-Pop Top Songs', 'itunes-all-songs': 'iTunes Store · All Genres Top Songs' },
     },
     music: {
-      title: 'Songs to keep playing until the night ends.',
+      title: 'Songs that echo your memories are right here.',
       description: 'Albums and new songs from Nowa Music. Gentle J-POP ballads with female vocals.',
       more: 'Listen more (YouTube channel)',
     },
@@ -332,7 +332,7 @@ export const messages = {
       charts: { 'itunes-jpop-songs': 'iTunes Store · J-Pop 톱 송', 'itunes-all-songs': 'iTunes Store · 전체 장르 톱 송' },
     },
     music: {
-      title: '밤이 끝날 때까지, 틀어 둘 수 있는 노래.',
+      title: '당신의 기억과 겹치는 노래가, 여기 있어요.',
       description: 'Nowa Music의 앨범과 최신 곡. 밤에 조용히 곁을 지켜 주는 여성 보컬의 J-POP 발라드.',
       more: '더 듣기 (YouTube 채널)',
     },
@@ -442,7 +442,7 @@ export const messages = {
       charts: { 'itunes-jpop-songs': 'iTunes Store・J-Pop 熱門歌曲', 'itunes-all-songs': 'iTunes Store・全部類型 熱門歌曲' },
     },
     music: {
-      title: '能一直播放到夜晚結束的歌。',
+      title: '與你的記憶重疊的歌，就在這裡。',
       description: 'Nowa Music 的專輯與最新歌曲。在夜裡靜靜陪伴你的女聲 J-POP 抒情歌。',
       more: '聆聽更多（YouTube 頻道）',
     },
@@ -553,7 +553,7 @@ export const messages = {
       charts: { 'itunes-jpop-songs': 'iTunes Store · J-Pop Top Songs', 'itunes-all-songs': 'iTunes Store · Top Songs (geral)' },
     },
     music: {
-      title: 'Músicas para deixar tocando até a noite acabar.',
+      title: 'Aqui estão as músicas que se encontram com as suas lembranças.',
       description: 'Álbuns e músicas novas da Nowa Music. Baladas suaves de J-POP com voz feminina.',
       more: 'Ouvir mais (canal no YouTube)',
     },
@@ -664,7 +664,7 @@ export const messages = {
       charts: { 'itunes-jpop-songs': 'iTunes Store · J-Pop Top Songs', 'itunes-all-songs': 'iTunes Store · Top Songs Semua Genre' },
     },
     music: {
-      title: 'Lagu untuk menemani hingga malam berakhir.',
+      title: 'Lagu yang berpadu dengan kenanganmu ada di sini.',
       description: 'Album dan lagu terbaru dari Nowa Music. Balada J-POP lembut dengan vokal perempuan.',
       more: 'Dengarkan lebih banyak (kanal YouTube)',
     },
@@ -775,7 +775,7 @@ export const messages = {
       charts: { 'itunes-jpop-songs': 'iTunes Store · J-Pop Top Songs', 'itunes-all-songs': 'iTunes Store · Top Songs ทุกแนว' },
     },
     music: {
-      title: 'เพลงที่เปิดฟังได้จนค่ำคืนสิ้นสุด',
+      title: 'เพลงที่ซ้อนทับกับความทรงจำของคุณ อยู่ที่นี่',
       description: 'อัลบั้มและเพลงใหม่จาก Nowa Music บัลลาด J-POP แผ่วเบาด้วยเสียงร้องหญิง',
       more: 'ฟังเพิ่มเติม (ช่อง YouTube)',
     },
