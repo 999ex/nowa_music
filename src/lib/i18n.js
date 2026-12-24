@@ -113,7 +113,7 @@ export const messages = {
     },
     music: {
       title: 'あなたの記憶と重なる歌が、ここにある。',
-      description: 'Nowa Music のアルバムと最新の楽曲。夜にそっと寄り添う女性ボーカルのJ-POPバラード。',
+      description: 'Nowa Music のアルバムと最新の楽曲。あなたの記憶にそっと重なる、女性ボーカルのJ-POPバラード。',
       more: 'もっと聴く（YouTubeチャンネル）',
     },
     about: {
@@ -223,7 +223,7 @@ export const messages = {
     },
     music: {
       title: 'Songs that echo your memories are right here.',
-      description: 'Albums and new songs from Nowa Music. Gentle J-POP ballads with female vocals.',
+      description: 'Albums and new songs from Nowa Music. Gentle J-POP ballads with female vocals that softly echo your memories.',
       more: 'Listen more (YouTube channel)',
     },
     about: {
@@ -333,7 +333,7 @@ export const messages = {
     },
     music: {
       title: '당신의 기억과 겹치는 노래가, 여기 있어요.',
-      description: 'Nowa Music의 앨범과 최신 곡. 밤에 조용히 곁을 지켜 주는 여성 보컬의 J-POP 발라드.',
+      description: 'Nowa Music의 앨범과 최신 곡. 당신의 기억에 살며시 겹쳐지는 여성 보컬의 J-POP 발라드.',
       more: '더 듣기 (YouTube 채널)',
     },
     about: {
@@ -443,7 +443,7 @@ export const messages = {
     },
     music: {
       title: '與你的記憶重疊的歌，就在這裡。',
-      description: 'Nowa Music 的專輯與最新歌曲。在夜裡靜靜陪伴你的女聲 J-POP 抒情歌。',
+      description: 'Nowa Music 的專輯與最新歌曲。輕輕與你的記憶重疊的女聲 J-POP 抒情歌。',
       more: '聆聽更多（YouTube 頻道）',
     },
     about: {
@@ -554,7 +554,7 @@ export const messages = {
     },
     music: {
       title: 'Aqui estão as músicas que se encontram com as suas lembranças.',
-      description: 'Álbuns e músicas novas da Nowa Music. Baladas suaves de J-POP com voz feminina.',
+      description: 'Álbuns e músicas novas da Nowa Music. Baladas suaves de J-POP com voz feminina, que se encontram com as suas lembranças.',
       more: 'Ouvir mais (canal no YouTube)',
     },
     about: {
@@ -665,7 +665,7 @@ export const messages = {
     },
     music: {
       title: 'Lagu yang berpadu dengan kenanganmu ada di sini.',
-      description: 'Album dan lagu terbaru dari Nowa Music. Balada J-POP lembut dengan vokal perempuan.',
+      description: 'Album dan lagu terbaru dari Nowa Music. Balada J-POP lembut dengan vokal perempuan yang berpadu dengan kenanganmu.',
       more: 'Dengarkan lebih banyak (kanal YouTube)',
     },
     about: {
@@ -776,7 +776,7 @@ export const messages = {
     },
     music: {
       title: 'เพลงที่ซ้อนทับกับความทรงจำของคุณ อยู่ที่นี่',
-      description: 'อัลบั้มและเพลงใหม่จาก Nowa Music บัลลาด J-POP แผ่วเบาด้วยเสียงร้องหญิง',
+      description: 'อัลบั้มและเพลงใหม่จาก Nowa Music บัลลาด J-POP เสียงร้องหญิงที่แผ่วเบาซ้อนทับกับความทรงจำของคุณ',
       more: 'ฟังเพิ่มเติม (ช่อง YouTube)',
     },
     about: {
