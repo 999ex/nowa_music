@@ -81,7 +81,7 @@ link:
 
 # 追加のリンク（ボタンが下に並ぶ）
 links:
-  - url: https://www.youtube.com/watch?v=1-Xk1MD5QvQ
+  - url: https://youtu.be/1-Xk1MD5QvQ
     label:
       ja: ミュージックビデオを見る（YouTube）
       en: Watch the music video (YouTube)
