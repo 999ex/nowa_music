@@ -45,6 +45,8 @@ const news = defineCollection({
       })
       .optional(),
     link: z.object({ url: z.string().url(), label: optionalTexts }).optional(),
+    // ボタンをもう1つ以上並べたいとき（link の下に続けて表示される）
+    links: z.array(z.object({ url: z.string().url(), label: optionalTexts })).default([]),
     draft: z.boolean().default(false),
   }),
 });

@@ -6,7 +6,8 @@ import { pickText, toParagraphs, formatDate, countryName } from '../../lib/news.
 const { lang = 'ja', entry } = Astro.props;
 const m = messages[lang].news;
 const chartsText = messages[lang].charts;
-const { date, title, body, rankings, link } = entry.data;
+const { date, title, body, rankings, link, links } = entry.data;
+const allLinks = [...(link ? [link] : []), ...links];
 
 const heading = pickText(title, lang);
 const paragraphs = toParagraphs(pickText(body, lang));
@@ -93,14 +94,14 @@ const description = paragraphs[0]?.join(' ') ?? m.description;
           </section>
         )}
 
-        {link && (
+        {allLinks.map((l) => (
           <p class="news__link">
-            <a href={link.url} target="_blank" rel="noopener">
-              <span>{pickText(link.label, lang) || link.url}</span>
+            <a href={l.url} target="_blank" rel="noopener">
+              <span>{pickText(l.label, lang) || l.url}</span>
               <span aria-hidden="true">↗</span>
             </a>
           </p>
-        )}
+        ))}
 
         <p class="more"><a href={localePath(lang, '/news/')}>{m.back}</a></p>
       </div>
@@ -191,6 +192,7 @@ const description = paragraphs[0]?.join(' ') ?? m.description;
   }
 
   .news__link { margin: 3rem 0 0; }
+  .news__link + .news__link { margin-top: 1rem; }
   .news__link a {
     display: inline-flex;
     align-items: center;
