@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-29T04:41:38.873Z",
-  "checkedDate": "2026-12-29",
+  "checkedAt": "2026-12-30T03:29:47.456Z",
+  "checkedDate": "2026-12-30",
   "releasesChecked": 118,
   "songs": [
     {
@@ -139,7 +139,7 @@
           "chartLabel": "iTunes Store • J-Pop トップソング",
           "country": "dd",
           "countryLabel": "ドイツ",
-          "current": 47,
+          "current": 64,
           "best": 17,
           "bestDate": "2026-12-28"
         },
@@ -660,7 +660,7 @@
           "chartLabel": "iTunes Store • J-Pop トップソング",
           "country": "br",
           "countryLabel": "ブラジル",
-          "current": 41,
+          "current": null,
           "best": 8,
           "bestDate": "2026-12-22"
         }
