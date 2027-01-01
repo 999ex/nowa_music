@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-31T03:39:32.462Z",
-  "checkedDate": "2026-12-31",
+  "checkedAt": "2027-01-01T03:46:39.684Z",
+  "checkedDate": "2027-01-01",
   "releasesChecked": 119,
   "songs": [
     {
@@ -22,7 +22,7 @@
           "chartLabel": "iTunes Store • J-Pop トップソング",
           "country": "gb",
           "countryLabel": "イギリス",
-          "current": null,
+          "current": 23,
           "best": 1,
           "bestDate": "2026-10-31"
         },
@@ -40,7 +40,7 @@
           "chartLabel": "iTunes Store • J-Pop トップソング",
           "country": "us",
           "countryLabel": "アメリカ",
-          "current": null,
+          "current": 26,
           "best": 1,
           "bestDate": "2026-11-03"
         },
@@ -139,7 +139,7 @@
           "chartLabel": "iTunes Store • J-Pop トップソング",
           "country": "dd",
           "countryLabel": "ドイツ",
-          "current": 97,
+          "current": null,
           "best": 17,
           "bestDate": "2026-12-28"
         },
@@ -325,6 +325,15 @@
           "current": null,
           "best": 21,
           "bestDate": "2026-11-06"
+        },
+        {
+          "chart": "itunes-jpop-songs",
+          "chartLabel": "iTunes Store • J-Pop トップソング",
+          "country": "gb",
+          "countryLabel": "イギリス",
+          "current": 32,
+          "best": 32,
+          "bestDate": "2027-01-01"
         }
       ]
     },
@@ -699,6 +708,22 @@
       ]
     },
     {
+      "id": "cYzdfTMX:もしも願いがひとつだけ叶うなら",
+      "title": "もしも願いがひとつだけ叶うなら",
+      "url": "https://linkco.re/cYzdfTMX",
+      "rows": [
+        {
+          "chart": "itunes-jpop-songs",
+          "chartLabel": "iTunes Store • J-Pop トップソング",
+          "country": "gb",
+          "countryLabel": "イギリス",
+          "current": 29,
+          "best": 29,
+          "bestDate": "2027-01-01"
+        }
+      ]
+    },
+    {
       "id": "CNRNhyQP:伝えられなかった想い",
       "title": "伝えられなかった想い",
       "url": "https://linkco.re/CNRNhyQP",
@@ -727,6 +752,22 @@
           "current": null,
           "best": 2,
           "bestDate": "2026-10-31"
+        }
+      ]
+    },
+    {
+      "id": "dMgEANXU:消えない想いのままで",
+      "title": "消えない想いのままで",
+      "url": "https://linkco.re/dMgEANXU",
+      "rows": [
+        {
+          "chart": "itunes-jpop-songs",
+          "chartLabel": "iTunes Store • J-Pop トップソング",
+          "country": "gb",
+          "countryLabel": "イギリス",
+          "current": 33,
+          "best": 33,
+          "bestDate": "2027-01-01"
         }
       ]
     },
