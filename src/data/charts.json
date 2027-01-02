@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2027-01-01T03:46:39.684Z",
-  "checkedDate": "2027-01-01",
+  "checkedAt": "2027-01-02T03:21:46.806Z",
+  "checkedDate": "2027-01-02",
   "releasesChecked": 119,
   "songs": [
     {
@@ -22,7 +22,7 @@
           "chartLabel": "iTunes Store • J-Pop トップソング",
           "country": "gb",
           "countryLabel": "イギリス",
-          "current": 23,
+          "current": 54,
           "best": 1,
           "bestDate": "2026-10-31"
         },
@@ -40,7 +40,7 @@
           "chartLabel": "iTunes Store • J-Pop トップソング",
           "country": "us",
           "countryLabel": "アメリカ",
-          "current": 26,
+          "current": null,
           "best": 1,
           "bestDate": "2026-11-03"
         },
@@ -331,7 +331,7 @@
           "chartLabel": "iTunes Store • J-Pop トップソング",
           "country": "gb",
           "countryLabel": "イギリス",
-          "current": 32,
+          "current": 72,
           "best": 32,
           "bestDate": "2027-01-01"
         }
@@ -717,7 +717,7 @@
           "chartLabel": "iTunes Store • J-Pop トップソング",
           "country": "gb",
           "countryLabel": "イギリス",
-          "current": 29,
+          "current": null,
           "best": 29,
           "bestDate": "2027-01-01"
         }
@@ -736,6 +736,22 @@
           "current": null,
           "best": 10,
           "bestDate": "2026-11-13"
+        }
+      ]
+    },
+    {
+      "id": "hC5NzD9n:最後の恋が、今も胸にある",
+      "title": "最後の恋が、今も胸にある",
+      "url": "https://linkco.re/hC5NzD9n",
+      "rows": [
+        {
+          "chart": "itunes-jpop-songs",
+          "chartLabel": "iTunes Store • J-Pop トップソング",
+          "country": "gb",
+          "countryLabel": "イギリス",
+          "current": 34,
+          "best": 34,
+          "bestDate": "2027-01-02"
         }
       ]
     },
@@ -765,7 +781,7 @@
           "chartLabel": "iTunes Store • J-Pop トップソング",
           "country": "gb",
           "countryLabel": "イギリス",
-          "current": 33,
+          "current": null,
           "best": 33,
           "bestDate": "2027-01-01"
         }
